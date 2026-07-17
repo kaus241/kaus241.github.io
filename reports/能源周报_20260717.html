@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>能源行业周报 | 2026年7月第2周 | 王泽远</title>
+<style>
+  :root {
+    --deep-blue: #1a365d;
+    --blue-800: #1e40af;
+    --blue-600: #2563eb;
+    --blue-100: #dbeafe;
+    --warm-yellow: #ecc94b;
+    --yellow-100: #fefcbf;
+    --yellow-50: #fffff0;
+    --white: #ffffff;
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-500: #6b7280;
+    --gray-700: #374151;
+    --gray-900: #111827;
+    --red-500: #ef4444;
+    --red-100: #fee2e2;
+    --red-700: #b91c1c;
+    --green-500: #22c55e;
+    --green-100: #dcfce7;
+    --green-700: #15803d;
+    --orange-500: #f97316;
+    --orange-100: #ffedd5;
+    --orange-700: #c2410c;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Microsoft YaHei", sans-serif;
+    background: var(--gray-50);
+    color: var(--gray-900);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+  /* Header */
+  .report-header {
+    background: linear-gradient(135deg, var(--deep-blue) 0%, #0f2b4a 100%);
+    color: var(--white);
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .report-header::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(236,201,75,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .report-header h1 { font-size: 1.75rem; font-weight: 800; line-height: 1.3; position: relative; z-index: 1; }
+  .report-header .subtitle { font-size: 1rem; opacity: 0.85; margin-top: 0.5rem; position: relative; z-index: 1; }
+  .report-header .meta { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; position: relative; z-index: 1; }
+  .badge {
+    display: inline-block;
+    background: var(--warm-yellow);
+    color: var(--deep-blue);
+    font-weight: 700;
+    font-size: 0.75rem;
+    padding: 0.2em 0.6em;
+    border-radius: 4px;
+    letter-spacing: 0.02em;
+  }
+
+  /* Section titles */
+  .section-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--deep-blue);
+    border-left: 4px solid var(--warm-yellow);
+    padding-left: 0.75rem;
+    margin: 2.5rem 0 1rem;
+    line-height: 1.3;
+  }
+  .subsection-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--blue-800);
+    margin: 1.5rem 0 0.75rem;
+  }
+
+  /* Cards */
+  .card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 10px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .card--highlight {
+    border-left: 4px solid var(--warm-yellow);
+    background: var(--yellow-50);
+  }
+  .card--danger {
+    border-left: 4px solid var(--red-500);
+    background: var(--red-100);
+  }
+  .card--success {
+    border-left: 4px solid var(--green-500);
+    background: var(--green-100);
+  }
+  .card__label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gray-500);
+    margin-bottom: 0.35rem;
+  }
+  .card__title { font-size: 1.05rem; font-weight: 700; color: var(--deep-blue); margin-bottom: 0.4rem; }
+  .card__body { font-size: 0.92rem; color: var(--gray-700); }
+  .card__body p { margin-bottom: 0.5rem; }
+  .card__body p:last-child { margin-bottom: 0; }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th {
+    background: var(--deep-blue);
+    color: var(--white);
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  td { padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--gray-200); vertical-align: top; }
+  tr:nth-child(even) td { background: var(--gray-50); }
+  tr:hover td { background: var(--yellow-50); }
+
+  /* Rating badges */
+  .rating { display: inline-block; border-radius: 4px; padding: 0.15em 0.5em; font-size: 0.8rem; font-weight: 700; line-height: 1.4; }
+  .rating--green { background: var(--green-100); color: var(--green-700); }
+  .rating--yellow { background: var(--orange-100); color: var(--orange-700); }
+  .rating--orange { background: var(--orange-100); color: var(--orange-700); }
+  .rating--red { background: var(--red-100); color: var(--red-700); }
+
+  /* Debate quotes */
+  .debate-block {
+    background: var(--gray-50);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin: 0.75rem 0;
+    border: 1px solid var(--gray-200);
+  }
+  .debate-block .speaker {
+    font-weight: 700;
+    color: var(--deep-blue);
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+  }
+  .debate-block .quote { font-size: 0.9rem; color: var(--gray-700); font-style: italic; }
+
+  /* Alert / Callout */
+  .callout {
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+  }
+  .callout--warn {
+    background: var(--yellow-50);
+    border: 1px solid var(--warm-yellow);
+  }
+  .callout--info {
+    background: var(--blue-100);
+    border: 1px solid var(--blue-600);
+  }
+  .callout--danger {
+    background: var(--red-100);
+    border: 1px solid var(--red-500);
+  }
+
+  /* Actions checklist */
+  .checklist { list-style: none; padding: 0; }
+  .checklist li {
+    padding: 0.6rem 0 0.6rem 2rem;
+    position: relative;
+    border-bottom: 1px solid var(--gray-200);
+    font-size: 0.9rem;
+  }
+  .checklist li::before {
+    content: '☐';
+    position: absolute;
+    left: 0.25rem;
+    color: var(--gray-500);
+    font-size: 1rem;
+  }
+  .checklist li.done::before { content: '☑'; color: var(--green-500); }
+  .checklist li.urgent::before { content: '☐'; color: var(--red-500); font-weight: 700; }
+
+  /* Divider */
+  hr { border: none; border-top: 2px solid var(--gray-200); margin: 2rem 0; }
+
+  /* Footer */
+  .report-footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--gray-500);
+    padding: 2rem 0 1rem;
+  }
+
+  /* Print */
+  @media print {
+    body { background: white; font-size: 12px; }
+    .container { max-width: 100%; padding: 0; }
+    .report-header { background: var(--deep-blue) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card { box-shadow: none; break-inside: avoid; }
+    table { font-size: 0.75rem; }
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .container { padding: 1rem 0.75rem; }
+    .report-header { padding: 1.5rem 1rem; }
+    .report-header h1 { font-size: 1.35rem; }
+    .section-title { font-size: 1.15rem; }
+  }
+
+  /* Signal grid */
+  .signal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.75rem; }
+  .signal-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  .signal-card .dim { font-size: 0.7rem; font-weight: 700; color: var(--blue-600); text-transform: uppercase; letter-spacing: 0.04em; }
+  .signal-card h3 { font-size: 0.95rem; margin: 0.3rem 0; color: var(--deep-blue); }
+
+  /* Accordion-like details */
+  details { margin: 0.75rem 0; }
+  details summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--deep-blue);
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+  }
+  details summary:hover { color: var(--blue-600); }
+  details .content { padding: 0.5rem 0 0.5rem 1rem; border-left: 2px solid var(--gray-200); }
+
+  /* Numbered list */
+  ol.styled { padding-left: 1.5rem; }
+  ol.styled li { margin-bottom: 0.6rem; font-size: 0.9rem; }
+  ol.styled li strong { color: var(--deep-blue); }
+
+  .conf { background: #fff8e1; border-left: 3px solid var(--orange-500); padding: 0.4rem 0.75rem; margin: 0.3rem 0; font-size: 0.82rem; border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- ===== HEADER ===== -->
+<header class="report-header">
+  <h1>能源行业信息周报</h1>
+  <div class="subtitle">2026年7月第2周（7月11日—17日）&nbsp;·&nbsp;聚焦粉煤灰气力输送研究方向</div>
+  <div class="meta">
+    <span>王泽远 专用</span>
+    <span>能源/动力工程</span>
+    <span class="badge">30-Agent圆桌辩论</span>
+  </div>
+</header>
+
+<!-- Methodology -->
+<div class="card card--highlight">
+  <div class="card__label">分析方法</div>
+  <div class="card__body">
+    <p>本周报基于<strong>30个专业Agent</strong>协同产出：7个维度专家（国内政策A、国际能源B、新能源发电C、储能技术D、氢能与碳捕集E、材料与前沿技术F、民间声音与市场情绪G）分别产出深度报告→互相批评与修正→圆桌辩论（3大议题）→综合裁决→商业提案与批判→现实性审查。最终由前端设计师整合为单页HTML报告。</p>
+    <p>所有Agent均使用DeepSeek-V4-Pro模型，通过Anthropic兼容API调用。信息检索截止2026年7月17日。</p>
+  </div>
+</div>
+
+<!-- ===== SECTION 1: NEWS PANORAMA ===== -->
+<h2 class="section-title">一、本周能源行业新闻全景</h2>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th style="width:10%">维度</th>
+      <th style="width:12%">专家</th>
+      <th style="width:38%">本周关键动态</th>
+      <th style="width:15%">信号强度</th>
+      <th style="width:25%">置信度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>国内政策</strong></td>
+      <td>A</td>
+      <td>国务院7月9日印发《"十五五"碳达峰行动方案》，20万亿投资框架，新型储能目标3亿千瓦，100个零碳园区；输配电价8月1日执行新版；各省储能容量补偿细则7月集中出台</td>
+      <td><span class="rating rating--green">极高</span></td>
+      <td>方向[高] / 执行[中]</td>
+    </tr>
+    <tr>
+      <td><strong>国际能源</strong></td>
+      <td>B</td>
+      <td>IEA确认2025年可再生能源发电量首次与煤电持平（各34%），2026年预计超越；美国对东南亚光伏AD/CVD终裁（7月13日）；霍尔木兹海峡中断后亚洲买家抢购美国LNG</td>
+      <td><span class="rating rating--green">极高</span></td>
+      <td>[高]（回顾性统计）</td>
+    </tr>
+    <tr>
+      <td><strong>新能源发电</strong></td>
+      <td>C</td>
+      <td>Q1光伏利用率91.2%/风电91.9%，多省Q2弃光率超15%，部分上市公司上网电量骤降30%以上；《能源领域节能降碳行动计划（2026-2028年）》7月10日发布</td>
+      <td><span class="rating rating--green">高</span></td>
+      <td>[高]（消纳数据确凿）</td>
+    </tr>
+    <tr>
+      <td><strong>储能技术</strong></td>
+      <td>D</td>
+      <td>分布式电源接入新规6月实施，红黄绿三色分区，储能升级为黄区/红区"准入必要条件"；宁德时代钠电标称>15,000次循环；钠电平价时点BNEF预测2027底-2028年</td>
+      <td><span class="rating rating--green">极高</span></td>
+      <td>[中-高]（定义分歧未消）</td>
+    </tr>
+    <tr>
+      <td><strong>氢能与碳捕集</strong></td>
+      <td>E</td>
+      <td>全国碳价突破90元/吨；库车绿氢项目运行数据优于设计值（4.2kWh/Nm³）；"云韬一号"氢能船7月16日吉水；碳捕集能耗366.7kWh/tCO₂（2026年最新文献）</td>
+      <td><span class="rating rating--green">高</span></td>
+      <td>碳价[高] / 绿氢[中]</td>
+    </tr>
+    <tr>
+      <td><strong>材料与前沿技术</strong></td>
+      <td>F</td>
+      <td>协鑫光电GW级钙钛矿产线2025年10月已产出首片，百MW出货进行中；先导式粉煤灰智能输送系统（120t/h/2000m+/灰气比40kg/kg/节能>50%）已有工程案例；AI堵料预测算法故障响应&lt;10秒</td>
+      <td><span class="rating rating--green">高</span></td>
+      <td>钙钛矿[高] / AI输送[中-高]</td>
+    </tr>
+    <tr>
+      <td><strong>民间声音</strong></td>
+      <td>G</td>
+      <td>储能电站1922次非计划停运（单次平均34.62小时），宁夏3次以上非停直接扣全年容量电费；陕西系统运行费从19.6暴涨至96.9元/MWh；浙江7月调整工商业分时电价（居民未调）</td>
+      <td><span class="rating rating--yellow">中</span></td>
+      <td>[中-低]（信源偏差：微博/知乎/雪球）</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ===== SECTION 2: ROUNDTABLE HIGHLIGHTS ===== -->
+<h2 class="section-title">二、圆桌辩论精选</h2>
+<p style="color:var(--gray-500);font-size:0.85rem;margin-bottom:1rem;">七位专家三议题辩论。以下为最精彩的观点碰撞片段。</p>
+
+<div class="debate-block">
+  <div class="speaker">议题一 · 本周最重要的趋势信号是什么？</div>
+  <div class="quote">"G专家，你的'温差'是真实存在的，但你不能因为执行有不确定性就否定方向的信号价值。政策文本不是空话——它锁定了财政资源的投向、地方政府的考核指标、央企的投资KPI。"<br><span style="font-style:normal;color:var(--gray-500);">—— A专家（国内政策）</span></div>
+</div>
+<div class="debate-block">
+  <div class="quote">"正是这个'程度问题'才是关键。储能容量补偿只覆盖回本所需收益的15%-20%，全国电化学储能1922次非计划停运，宁夏3次以上非停直接扣全年容量电费。上面说3亿千瓦目标，下面电站运营方血流成河。"<br><span style="font-style:normal;color:var(--gray-500);">—— G专家（民间声音）</span></div>
+</div>
+<div class="debate-block">
+  <div class="quote">"IEA《全球能源回顾2026》确认：2025年可再生能源发电量首次与煤电持平。这不是某国的政策文件，这是物理世界的实际发电量。化石能源时代从'终结论'进入'数据确认'阶段。A专家说的碳达峰方案，B专家的贸易壁垒，C专家的消纳危机——底层驱动都是这件事。"<br><span style="font-style:normal;color:var(--gray-500);">—— B专家（国际能源格局）</span></div>
+</div>
+<div class="debate-block">
+  <div class="quote">"各位的提名都在宏观和中观层面。钙钛矿GW级产线已产出首片，百MW出货正在发生——这是<strong>进行时</strong>不是未来时。如果钙钛矿叠层组件量产兑现，光伏成本曲线将迎来又一次断崖式下降。届时C专家担心的消纳危机将变得更加尖锐。"<br><span style="font-style:normal;color:var(--gray-500);">—— F专家（材料与前沿技术）</span></div>
+</div>
+<div class="debate-block">
+  <div class="speaker">议题二 · 对用户（粉煤灰气力输送研究生）最重要的信号？</div>
+  <div class="quote">"粉煤灰气力输送领域2025-2026年出现了大量直接技术进展——先导式智能系统、AI堵料预测、数字孪生、纳米自润滑涂层。这些不是政策利好，不是市场预测——是已经在工程现场跑的技术。对用户而言，搞清楚这些技术的原理和工程表现，比关注任何宏观政策都紧迫。"<br><span style="font-style:normal;color:var(--gray-500);">—— F专家</span></div>
+</div>
+<div class="debate-block">
+  <div class="quote">"2030年煤电达峰时用户还没副教授职称。等他成为独立PI、能自己选方向的时候，市场已经从增量博弈变成了存量竞争。稳定性不是'不会消失'——是'蛋糕在缩水'。用户的职业时钟在滴答作响。"<br><span style="font-style:normal;color:var(--gray-500);">—— G专家</span></div>
+</div>
+<div class="debate-block">
+  <div class="quote">"关停小机组→大机组集中→单点灰量增大→气力输送需求提升，输送系统的技术门槛和附加值都在升高。这不是一个萎缩市场——这是从'低端铺量'到'高端提质'的结构升级。"<br><span style="font-style:normal;color:var(--gray-500);">—— A专家（反驳G专家的"倒计时"叙事）</span></div>
+</div>
+<div class="debate-block">
+  <div class="speaker">议题三 · 辩论暴露的不确定性</div>
+  <div class="quote">"我不知分母，你也不知。能源局运行数据不公开，上市公司储能毛利率藏在合并报表。所有判断——乐观和悲观——都建立在信息不完整的基础上。<strong>这是整个辩论的元不确定性。</strong>"<br><span style="font-style:normal;color:var(--gray-500);">—— G专家（回应A专家的"分母问题"质疑）</span></div>
+</div>
+<div class="debate-block">
+  <div class="quote">"七位专家在'钠电池何时平价'上给出了三个不同时间点，跨度2年。分歧的根源不在数据——在于对'平价'的定义不同：电芯级vs系统级？实验室vs量产？补贴前vs补贴后？定义分歧比数据分歧更致命。"<br><span style="font-style:normal;color:var(--gray-500);">—— D专家</span></div>
+</div>
+
+<!-- ===== SECTION 3: KEY SIGNALS ===== -->
+<h2 class="section-title">三、本周关键趋势信号 Top 3</h2>
+<p style="color:var(--gray-500);font-size:0.85rem;margin-bottom:1rem;">经圆桌辩论与综合裁决排名。</p>
+
+<div class="signal-grid">
+  <div class="signal-card">
+    <div class="dim">No.1 · 国内政策 A</div>
+    <h3>《"十五五"碳达峰行动方案》发布</h3>
+    <p style="font-size:0.85rem;color:var(--gray-700);">20万亿投资框架、新型储能3亿千瓦目标、100个零碳园区、国家低碳转型基金。未来五年能源投资的"总施工图"——定义天花板和地板。</p>
+    <p style="font-size:0.75rem;color:var(--gray-500);margin-top:0.5rem;">置信度：方向[高] / 执行路径[中]</p>
+  </div>
+  <div class="signal-card">
+    <div class="dim">No.2 · 国际能源格局 B</div>
+    <h3>全球可再生能源发电量首超煤电</h3>
+    <p style="font-size:0.85rem;color:var(--gray-700);">2025年各占34%，2026年预计可再生能源超越煤电成为全球最大电源。不是预测——是已发生的物理事实。IEA回顾性统计确认。</p>
+    <p style="font-size:0.75rem;color:var(--gray-500);margin-top:0.5rem;">置信度：[高]</p>
+  </div>
+  <div class="signal-card">
+    <div class="dim">No.3 · 储能技术 D</div>
+    <h3>储能从"可选"升级为"准入必要条件"</h3>
+    <p style="font-size:0.85rem;color:var(--gray-700);">2026年6月分布式电源接入新规，红黄绿三色分区。储能成为黄区/红区项目准入条件——从"鼓励"到"必须"的质变信号。</p>
+    <p style="font-size:0.75rem;color:var(--gray-500);margin-top:0.5rem;">置信度：[中-高]</p>
+  </div>
+</div>
+
+<!-- Honorable mention: Carbon price -->
+<div class="card" style="margin-top:0.75rem;">
+  <div class="card__label">第四名（未进入Top 3但高度共识）</div>
+  <div class="card__title">全国碳价突破90元/吨 —— 可量化、每日更新、无需"置信度折价"的硬信号</div>
+  <div class="card__body">
+    <p>90元/吨意味着煤电碳成本从"可忽略"进入"触及痛感"区间。碳市场扩容在即（钢铁、水泥、铝业"即将纳入"），若2027年扩容落地，碳价可能跳升至150元以上。E专家指出：碳价是唯一不需要等待"落实"的信号——它每天在市场里发挥实际作用。</p>
+  </div>
+</div>
+
+<details>
+  <summary>其余重要信号（按维度排列）</summary>
+  <div class="content">
+    <p><strong>[C] 风光利用率逼近90%红线：</strong>Q1光伏91.2%、风电91.9%，多省弃光率超15%。消纳瓶颈成为可再生能源增长的"硬约束"。</p>
+    <p><strong>[F] 钙钛矿GW级出货进行时：</strong>协鑫2025年10月已产出首片，百MW出货正在发生。若2027-2028年GW级兑现，光伏成本再降40%。</p>
+    <p><strong>[D] 钠电池循环寿命突破15000次：</strong>宁德时代"钠新"标称>15,000次（亚琛工大拆解验证），大幅修正此前"3000-6000次"的过时数据。</p>
+    <p><strong>[E] 库车绿氢运行数据优于设计值：</strong>4.2kWh/Nm³（设计值4.5），化工/炼化局部平价已出现，全面平价仍为2030年前后（BNEF基准情景）。</p>
+    <p><strong>[G] 储能运营端"温差"信号：</strong>1922次非停、陕西系统运行费暴涨5倍、容量补偿只覆盖15-20%——政策叙事与产业现实的鸿沟未化解。</p>
+    <p><strong>[A] 循环经济"十五五"规划：</strong>首次提出45亿吨大宗固废综合利用量化目标，确认"拓宽粉煤灰综合利用渠道"政策延续性。</p>
+  </div>
+</details>
+
+<!-- ===== SECTION 4: DIRECTLY RELATED ===== -->
+<h2 class="section-title">四、与你研究直接相关 —— 粉煤灰气力输送信号</h2>
+
+<div class="card card--highlight">
+  <div class="card__label">最直接信号 · F专家补充（经多轮修正与交叉验证）</div>
+  <div class="card__title">粉煤灰气力输送正从"传统工程"进入"智能化升级"阶段</div>
+  <div class="card__body">
+    <p>2025-2026年，该领域出现大量被多份报告系统性遗漏的直接技术进展：</p>
+    <ul style="margin:0.5rem 0 0.5rem 1.5rem;font-size:0.9rem;">
+      <li><strong>先导式智能输送系统：</strong>静压栓流差压原理，单管120t/h，灰气比40kg/kg，综合节能>50%，支持2000m+超远距离输送。已有工程现场案例。</li>
+      <li><strong>AI堵料预测算法：</strong>基于压力/流速/浓度多维时序数据，故障响应&lt;10秒，堵管率降至传统方案的1/5。</li>
+      <li><strong>数字孪生全生命周期管理：</strong>将输送管道系统的设计-运行-维护全流程数字化，支持虚拟调试和预测性维护。</li>
+      <li><strong>纳米自润滑涂层管道：</strong>降低内壁摩擦系数，减少堵管概率，延长管道寿命。</li>
+    </ul>
+    <p style="margin-top:0.75rem;"><strong>对你意味着什么：</strong>这些不是论文概念——是工程现场产品。你不需要切换方向就能参与一个技术服务升级的周期。AI+传统工程交叉是研究生可以建立学术壁垒的方向。G专家的"时钟滴答"在技术创新层面不成立——升级需求与煤电装机总量的关联度弱于预期。</p>
+    <div class="conf">[待确认] 先导式智能输送系统（120t/h/2000m+）的第三方运行数据尚未公开发布——当前信息来源于供应商技术资料。需等待独立验证报告。</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card__label">政策框架信号 · A专家</div>
+  <div class="card__title">煤电达峰时间表锁定：2030年约15.4亿千瓦，"十五五"仍新增约2亿千瓦</div>
+  <div class="card__body">
+    <p><strong>关键结构变化：</strong>关停小机组→排放向大机组集中→单点灰量增大→气力输送需求结构性提升。不是简单的"煤电萎缩→粉煤灰减少"线性关系。</p>
+    <p><strong>时间窗口判断：</strong>粉煤灰年度总产量在2030年前仍将增长——你的硕博阶段恰好覆盖增量窗口。2030年后进入约10年平台期（约15.4亿千瓦），此后缓慢下降，2060年仍保留约9亿千瓦。方向不会突然消失，但增长斜率2030年后放缓。</p>
+    <p><strong>政策延续性：</strong>"拓宽粉煤灰综合利用渠道"从"十二五"写到"十五五"，15年连贯性意味着方向不会突然消失——但这是连续性表述，信号强度有限。</p>
+    <div class="conf">[待确认] 关停小机组的具体时间表和区域分布取决于各省执行力度——地方政府"层层加码"风险（A专家修正版已标注）可能加速或延缓这一结构性变化。</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card__label">国际参照信号 · B专家</div>
+  <div class="card__title">印度铁路集装箱化粉煤灰运输 —— 不同技术路线的存在本身就是价值</div>
+  <div class="card__body">
+    <p>印度选择铁路+集装箱+气力卸载路径（与中国主流管道气力输送形成对比），说明粉煤灰大规模处理技术没有唯一的全球最优解。你的竞争力不在于"选了粉煤灰气力输送这个方向"——而在于能够比较、评价、改进不同技术路线。这是一种方法论层面的竞争力，不随着中国煤电达峰而贬值。</p>
+    <div class="conf">[待确认] 印度模式在中国的适用性尚未评估——中印在电力体制、铁路网络密度、粉煤灰品质分布上存在系统性差异。</div>
+  </div>
+</div>
+
+<!-- ===== SECTION 5: CAREER DIRECTIONS ===== -->
+<h2 class="section-title">五、创业/从业方向推荐（含现实性评级）</h2>
+<p style="color:var(--gray-500);font-size:0.85rem;margin-bottom:1rem;">经现实性审查（投资人视角批判），结合用户资源约束：全日制学生、启动资金&lt;5万、无团队、无公司资质。</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th>方向</th>
+      <th>原建议</th>
+      <th>现实性评级</th>
+      <th>学生可做？</th>
+      <th>核心理由</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>CFD技术博客+作品集</strong></td>
+      <td>为设计院提供CFD外包</td>
+      <td><span class="rating rating--green">🟢 可做</span></td>
+      <td>✅ 立即开始</td>
+      <td>0资金、0依赖。外包接不了（需营业执照），但技术博客是"能力证明"的最佳替代</td>
+    </tr>
+    <tr>
+      <td><strong>粉煤灰技术情报简报</strong></td>
+      <td>为中小企业提供订阅</td>
+      <td><span class="rating rating--green">🟢 可做</span></td>
+      <td>✅ 免费试用→付费</td>
+      <td>0资金、远程交付。第一个付费客户大概率来自导师合作方</td>
+    </tr>
+    <tr>
+      <td><strong>碳排放证书+CO₂管输CFD报告</strong></td>
+      <td>"流体力学+碳核算"交叉岗位</td>
+      <td><span class="rating rating--yellow">🟠 需毕业后全职</span></td>
+      <td>🔄 铺垫可开始</td>
+      <td>碳市场扩容说了三年未落地。考证+技术报告是合理铺垫</td>
+    </tr>
+    <tr>
+      <td><strong>CFD仿真服务（接单）</strong></td>
+      <td>为设计院/设备商做外包</td>
+      <td><span class="rating rating--yellow">🟡 需合作或小额投入</span></td>
+      <td>⚠️ 仅限导师横向框架内</td>
+      <td>设计院供应商准入需要营业执照。个人只能接"转包"——定价权在导师</td>
+    </tr>
+    <tr>
+      <td><strong>电厂气力输送技改咨询</strong></td>
+      <td>为中小电厂做技术评估</td>
+      <td><span class="rating rating--red">🔴 做不了</span></td>
+      <td>❌ 学生无法独立承接</td>
+      <td>电厂需要盖章正式报告。研究生进不了采购流程。应定位为学术调研而非商业服务</td>
+    </tr>
+    <tr>
+      <td><strong>AI堵料预测模型开发</strong></td>
+      <td>独立开发AI产品</td>
+      <td><span class="rating rating--red">🔴 做不了</span></td>
+      <td>❌ 无工业数据</td>
+      <td>AI工业算法的壁垒是数据获取权+客户关系，不是算法。学术数据≠工业数据</td>
+    </tr>
+    <tr>
+      <td><strong>粉煤灰基多孔碳（储能材料）</strong></td>
+      <td>制备钠电池负极材料</td>
+      <td><span class="rating rating--red">🔴 做不了</span></td>
+      <td>📄 仅限1-2篇论文</td>
+      <td>设备>20万、TRL 3-4、批次成分差异>50%、生物质硬碳已量产替代</td>
+    </tr>
+    <tr>
+      <td><strong>CCER方法学（粉煤灰建材化）</strong></td>
+      <td>写方法学草案</td>
+      <td><span class="rating rating--yellow">🟡 改写为学术铺垫</span></td>
+      <td>📄 改发学术论文</td>
+      <td>CCER备案主体必须是法人——个人无法备案。发论文→毕业后进起草工作组</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<!-- Details for top 3 directions -->
+<div class="card card--success">
+  <div class="card__label">🟢 推荐方向 1</div>
+  <div class="card__title">粉煤灰气力输送技术解析博客+知乎专栏</div>
+  <div class="card__body">
+    <p><strong>资金需求：0元。</strong>每周写一篇2000-3000字技术文章。选题来源：日常读的文献。</p>
+    <p>第一篇选题建议："负压稀相 vs 正压浓相 vs 先导式栓塞流——三种粉煤灰气力输送方式的压降、能耗与堵管率对比"。</p>
+    <p><strong>6个月后你将拥有24篇文章和一个领域个人品牌。</strong>24篇可搜索、可验证、可积累——比"接过3个CFD外包"可信度更高。</p>
+  </div>
+</div>
+
+<div class="card card--success">
+  <div class="card__label">🟢 推荐方向 2</div>
+  <div class="card__title">粉煤灰建材化技术情报简报（免费试用→付费）</div>
+  <div class="card__body">
+    <p><strong>资金需求：0元。</strong>唯一可能在不依赖导师的情况下产生真实商业收入的方向。</p>
+    <p><strong>极窄选题：</strong>"2026年Q3全球粉煤灰基建材化技术进展"——搜索Scopus+Web of Science+中国知网+国家知识产权局，汇编5页PDF。</p>
+    <p>免费发给5个人（导师合作方技术负责人、系里固废方向老师、知乎从业者）。如果2周内无人回复"有用"→你获得了一个价值连城的信息：<strong>粉煤灰行业情报简报没有真实付费需求。</strong></p>
+    <p>如果有人愿意付499元/月→建议先用后付（做3个月，满意再付）。</p>
+  </div>
+</div>
+
+<div class="card card--success">
+  <div class="card__label">🟢 推荐方向 3</div>
+  <div class="card__title">碳排放管理员考证 + CO₂管输CFD技术报告</div>
+  <div class="card__body">
+    <p><strong>资金需求：约2000元（考证）。</strong>为2-3年后（毕业后）铺路——碳市场扩容是确定性方向。</p>
+    <p><strong>并行操作：</strong>假设某钢铁厂（年产1000万吨粗钢，年排约1800万吨CO₂），设计CO₂捕集后管输方案——Aspen Plus/HYSYS流程模拟+Fluent管输CFD+EU-ETS碳价敏感性分析→30页英文技术报告→放GitHub和个人网站。</p>
+    <p>每周给这个方向2-3小时足够。不影响论文主业。</p>
+  </div>
+</div>
+
+<!-- ===== SECTION 6: TRAPS ===== -->
+<h2 class="section-title">六、应该避开的陷阱</h2>
+
+<div class="card card--danger">
+  <div class="card__label">⛔ 陷阱一</div>
+  <div class="card__title">任何需要"先买设备再找客户"的方向</div>
+  <div class="card__body">
+    <p><strong>具体包括：</strong>粉煤灰基多孔碳制备、纳米涂层管道测试、地聚合物配方开发。</p>
+    <p><strong>为什么危险：</strong>你的5万块钱经不起一次这种错误。实验室10克粉煤灰多孔碳100圈95%容量保持率→工业吨级需要8位数投资+5年+团队。实验室成功让你产生"我可以产业化"的错觉——这是小本创业者的墓志铭："设备买好了，客户在哪？"</p>
+  </div>
+</div>
+
+<div class="card card--danger">
+  <div class="card__label">⛔ 陷阱二</div>
+  <div class="card__title">AI+工业预测性维护（独立开发者模式）</div>
+  <div class="card__body">
+    <p><strong>核心悖论：</strong>AI工业算法的壁垒是数据获取权+客户关系——不是算法能力。学术论文的实验数据（3-5组工况、均值±标准差）与工业SCADA时序数据（每秒数条、含噪声、缺标签、工况频繁切换）是完全不同的两个世界。用学术数据训练的模型放到工业现场的准确率会从"论文里的92%"跌到"现场的37%"[待确认：此为类比估计，非实测数据]。</p>
+    <p><strong>替代方案：</strong>去Kaggle做公开工业数据集项目→写比赛方案→发技术博客。把AI定位为"方法论扩展能力"而非"产品"。</p>
+  </div>
+</div>
+
+<div class="card card--danger">
+  <div class="card__label">⛔ 陷阱三</div>
+  <div class="card__title">大型设备/系统工程类的"技术顾问"定位</div>
+  <div class="card__body">
+    <p><strong>具体包括：</strong>电厂技改咨询、先导式输送系统选型评估、碳捕集工程可研报告。</p>
+    <p><strong>"你能做"和"有人付钱让你做"之间差了：</strong>营业执照+专业资质+从业经验+行业人脉+法人主体+质保能力。六样东西你一样都没有。</p>
+    <p><strong>替代方案：</strong>把技术分析写成论文/博客，而非商业服务。学生阶段的任务是"让行业知道你有这个能力"，不是"把能力变现"。</p>
+  </div>
+</div>
+
+<div class="callout callout--warn">
+  <strong>投资人忠告：</strong>"5万块钱在学生阶段的正确用法不是'投入创业'，而是'投资自己'。2000元考证、3000元去2家电厂调研、0元写24篇博客——这些投入的回报率，远高于'买一台管式炉试着烧粉煤灰多孔碳然后发现卖不出去'。"
+</div>
+
+<!-- ===== SECTION 7: STARTER PLAN ===== -->
+<h2 class="section-title">七、学生阶段可执行起步方案 Top 3</h2>
+<p style="color:var(--gray-500);font-size:0.85rem;margin-bottom:1rem;">按"从0到1的距离"排序，投资自己的最优路径。</p>
+
+<div class="card">
+  <div class="card__label">🥇 第一名 · 距离1最近</div>
+  <div class="card__title">粉煤灰气力输送技术博客+知乎专栏（3个月见效）</div>
+  <div class="card__body">
+    <p><strong>为什么排第一：</strong>唯一一个完全由你控制、零依赖、零风险、且能持续积累的方向。不需要客户、不需要导师同意、不需要软件许可证。</p>
+    <p><strong>操作步骤：</strong></p>
+    <ol style="margin:0.5rem 0 0.5rem 1.5rem;font-size:0.9rem;">
+      <li>本周：拆解硕士论文中最漂亮的一个CFD工况→3000字技术解析文章（物理模型→边界条件→网格无关性验证→结果与经验公式对比）→发知乎"计算流体力学"话题下</li>
+      <li>每周一篇，选题来自日常读的文献（Scopus/知网最新气力输送论文→用中文解读+对比+评价）</li>
+      <li>同时开一个GitHub Pages个人网站，文章双语（中+英摘要），积累到24篇后合成一份"粉煤灰气力输送技术综述"PDF作品集</li>
+    </ol>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card__label">🥈 第二名 · 距离1较近</div>
+  <div class="card__title">粉煤灰建材化技术情报简报（6个月验证付费意愿）</div>
+  <div class="card__body">
+    <p><strong>为什么排第二：</strong>唯一可能在不依赖导师的情况下产生真实商业收入的方向。金额小，但"有人愿意付钱"这个信号比发几区论文更能回答"我能不能创业"。</p>
+    <p><strong>操作步骤：</strong></p>
+    <ol style="margin:0.5rem 0 0.5rem 1.5rem;font-size:0.9rem;">
+      <li>选极窄主题："2026年Q3全球粉煤灰基建材化技术进展"，搜索Scopus+WoS+知网+专利局→汇编5页PDF</li>
+      <li>发给5个人（导师合作方技术负责人+系里固废老师+知乎从业者）。附言："如果觉得有用，告诉我下一期你想看什么方向"</li>
+      <li>如果2周内有人回复"有用"→问："每月一期，499元/月，需要吗？"</li>
+      <li>如果3期后无人付费→你获得价值连城的信息：这个市场不存在。</li>
+    </ol>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card__label">🥉 第三名 · 距离1中等</div>
+  <div class="card__title">碳排放管理员考证 + CO₂管输CFD技术报告（1年铺垫）</div>
+  <div class="card__body">
+    <p><strong>为什么排第三：</strong>为毕业后铺路。碳市场扩容是确定性方向，"CFD+碳核算"交叉技能组合在扩容落地后有真实溢价。</p>
+    <p><strong>操作步骤：</strong></p>
+    <ol style="margin:0.5rem 0 0.5rem 1.5rem;font-size:0.9rem;">
+      <li>查人社部职业技能鉴定中心——"碳排放管理员"职业资格考试→报名+备考1-2个月→约2000元</li>
+      <li>假设某钢厂（1000万吨粗钢/年、1800万吨CO₂/年）→Aspen Plus/HYSYS流程模拟+Fluent管输CFD+EU-ETS碳价敏感性分析→30页英文报告→GitHub+个人网站</li>
+      <li>面试时：简历上多一行"已获碳排放管理员资格证"+一个"CO₂管输CFD技术报告"链接</li>
+    </ol>
+  </div>
+</div>
+
+<div class="callout callout--info">
+  <strong>优先级逻辑：</strong>主业是硕士论文→就业/考证是并行线。这三个方向每周共投入<strong>10-15小时</strong>足够（博客5h+简报3h+考证2h），不影响论文进度。
+</div>
+
+<!-- ===== SECTION 8: NEXT ACTIONS ===== -->
+<h2 class="section-title">八、下一步行动清单</h2>
+
+<h3 class="subsection-title">立即（从今天/这个周末开始）</h3>
+<ul class="checklist">
+  <li class="urgent">拆解一篇CFD工况→写3000字技术解析文章→发知乎"计算流体力学"话题</li>
+  <li>搜索Scopus+WoS+知网——近3个月粉煤灰建材化/气力输送最新文献，建一个Zotero文件夹</li>
+  <li>查人社部"碳排放管理员"最近一期考试报名时间</li>
+</ul>
+
+<h3 class="subsection-title">本周内</h3>
+<ul class="checklist">
+  <li>汇编第一期"2026年Q3粉煤灰基建材化技术进展"简报（5页PDF），发给5个人</li>
+  <li>整理GitHub Pages个人网站框架（Jekyll/Hugo），第一篇技术博客同步发布</li>
+  <li>与导师沟通：是否有燃煤电厂的横向项目或调研机会（差旅费走课题经费）</li>
+</ul>
+
+<h3 class="subsection-title">持续（每周/每月）</h3>
+<ul class="checklist">
+  <li>每周1篇技术博客（2000-3000字），知乎+个人网站同步</li>
+  <li>每月1期技术情报简报（若前3期验证了付费意愿则开始收费，否则停止）</li>
+  <li>备考碳排放管理员（每周2-3h），通过后开始CO₂管输CFD报告</li>
+  <li>跟踪钙钛矿GW级出货进展（协鑫光电2026年100MW目标是否达成）</li>
+  <li>跟踪宁德时代"钠新"15,000次循环是否通过第三方全周期验证</li>
+  <li>跟踪碳市场扩容至钢铁/水泥/铝业的具体时间表</li>
+</ul>
+
+<!-- ===== SECTION 9: POSTSCRIPT ===== -->
+<h2 class="section-title">九、辩论后记</h2>
+
+<h3 class="subsection-title">本周最有价值的争论</h3>
+<div class="card">
+  <div class="card__title">A vs G："政策温差"之争——方向正确 vs 执行失血</div>
+  <div class="card__body">
+    <p>这是本周圆桌辩论中分歧烈度最高的议题，且最终<strong>未能化解</strong>。</p>
+    <p><strong>A立场：</strong>政策方向确定（20万亿框架、3亿千瓦储能目标），执行偏差是"程度问题"——方案锁定了财政投向、地方考核、央企KPI。</p>
+    <p><strong>G立场：</strong>温差大到足以颠覆叙事——容量补偿只覆盖15-20%、1922次非停、宁夏扣罚政策、陕西系统运行费暴涨5倍——"3亿千瓦目标vs运营端血流成河"。</p>
+    <p><strong>无法化解的根源：</strong>能源局不公开储能电站全国运营数据（分母数据缺失）。此争议的核心瓶颈不是论据质量，而是<strong>公共数据的不可获取性</strong>——这是对整个行业的集体约束。</p>
+    <p><strong>对你的行为准则：</strong>当有人用"政策文件说XX"论证某个方向值得投入时，多问一句"实际运营数据怎么说？谁在为这件事流血？"</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card__title">F vs D+E："专注纵深" vs "锚点+期权"</div>
+  <div class="card__body">
+    <p><strong>F立场：</strong>粉煤灰气力输送智能化本身就是技术前沿，不应分散精力到储能材料或碳捕集。"什么都想沾一点→什么都做不深"。</p>
+    <p><strong>D+E立场：</strong>博士阶段用1篇核心论文做气力输送专深，1-2篇交叉论文做能力展示——不冲突。横向迁移不要求切换主方向。</p>
+    <p><strong>裁决：</strong>折中方案（锚点+期权）获多数支持。F的"分散精力"担忧作为约束条件：交叉论文应为"展示性"（证明可迁移性）而非"替代性"（不应取代气力输送主攻方向）。D提出的储能材料方向TRL仅3-4，标注为"学术入场券"而非"近期产业化路径"。</p>
+  </div>
+</div>
+
+<h3 class="subsection-title">本周被推翻的关键论断</h3>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>推翻论断</th><th>更正</th><th>来源</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>"国家能源局6月发布《新型储能氢储能专题指导意见》"</td><td>实际为7月10日《能源领域节能降碳行动计划》含氢储能内容，非单独专题</td><td>E专家修正</td></tr>
+    <tr><td>浙江居民电价"低谷涨到约0.70元/度"</td><td>7月调整为<strong>工商业</strong>分时电价，居民生活用电未调整（谷电第一档仍0.288元/度）</td><td>G专家修正</td></tr>
+    <tr><td>钠电池循环寿命"3000-6000次"</td><td>数据严重过时：2026年主流企业储能级电芯>8,000次，宁德时代标称>15,000次</td><td>D专家修正</td></tr>
+    <tr><td>"45亿吨目标至少追溯至2021年"</td><td>2021年十部委文件设"综合利用率60%"，45亿吨为2026年循环经济规划首次提出</td><td>F专家修正</td></tr>
+    <tr><td>钙钛矿"2027年底前百MW量产线将出现"</td><td>已是进行时：协鑫GW级产线2025年10月已产出首片</td><td>F专家修正</td></tr>
+    <tr><td>"海德公司粉煤灰气力输送案例"</td><td>来源为企业宣传材料，不可验证，已删除</td><td>A专家修正</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3 class="subsection-title">最有洞见的专家观察</h3>
+<div class="card">
+  <div class="card__body">
+    <p><strong>G专家的"元不确定性"揭示：</strong>"我不知分母，你也不知。能源局运行数据不公开，上市公司储能毛利率藏在合并报表。所有判断——乐观和悲观——都建立在信息不完整的基础上。"——这是七位专家共同面临的系统性约束：中国的能源数据公共基础设施尚未建成。</p>
+  </div>
+</div>
+<div class="card">
+  <div class="card__body">
+    <p><strong>F专家的"专注纵深"提醒：</strong>当D和E热情推荐储能材料和碳捕集时，F给出全场最清醒的约束——粉煤灰基多孔碳TRL 3-4、批次成分差异>50%、"什么都想沾一点可能导致什么都做不深"。这是"跨界"流行词背景下极为珍贵的判断。</p>
+  </div>
+</div>
+<div class="card">
+  <div class="card__body">
+    <p><strong>B专家的"窗口期"框架：</strong>将全球可再生能源超越煤电与中国煤电2030年达峰之间的时间差，转化为用户的职业窗口判断——"'十五五'是技术产业化的关键窗口"——比任何静态的职业建议都更有决策价值。</p>
+  </div>
+</div>
+
+<!-- ===== SECTION 10: PENDING CONFIRMATION ===== -->
+<h2 class="section-title">十、待确认清单</h2>
+<p style="color:var(--gray-500);font-size:0.85rem;margin-bottom:1rem;">以下为本报告涉及的、Agent无法在现有信息条件下确认的假设与数据点。使用前需自行核实。</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th style="width:5%">#</th><th>待确认事项</th><th style="width:18%">来源</th><th style="width:12%">重要性</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>先导式智能输送系统（120t/h/2000m+/灰气比40）的第三方独立运行数据是否已公开发布？当前信息来源于供应商技术资料</td><td>F专家</td><td><span class="rating rating--red">高</span></td></tr>
+    <tr><td>2</td><td>AI堵料预测模型在工业现场的真实准确率是多少？"堵管率降至传统1/5"是否有独立验证？</td><td>F专家</td><td><span class="rating rating--red">高</span></td></tr>
+    <tr><td>3</td><td>宁德时代"钠新">15,000次循环寿命是否通过第三方全周期验证（亚琛工大拆解是单一样本还是批次抽检）？</td><td>D专家</td><td><span class="rating rating--red">高</span></td></tr>
+    <tr><td>4</td><td>碳市场扩容至钢铁/水泥/铝业的具体时间表？"即将纳入"说了三年——2027年能否落地？</td><td>E专家</td><td><span class="rating rating--red">高</span></td></tr>
+    <tr><td>5</td><td>全国电化学储能电站的总数（分母）是多少？1922次非计划停运占多大比例？能源局未公开此数据</td><td>G专家</td><td><span class="rating rating--yellow">中</span></td></tr>
+    <tr><td>6</td><td>关停小机组的具体时间表？各省"层层加码"风险是否导致300MW以下机组加速退出？</td><td>A专家</td><td><span class="rating rating--yellow">中</span></td></tr>
+    <tr><td>7</td><td>协鑫光电2026年钙钛矿出货能否达100MW目标？若达成→2027-2028年GW级出货可期</td><td>F专家</td><td><span class="rating rating--yellow">中</span></td></tr>
+    <tr><td>8</td><td>"62%燃煤电厂已配备除灰系统"——此数据来源年份不可追溯（C专家报告已标注⚡存疑）</td><td>C专家</td><td><span class="rating rating--yellow">中</span></td></tr>
+    <tr><td>9</td><td>霍尔木兹海峡复航时间？决定"信任溢价"是短期应激还是结构性转变</td><td>B专家</td><td><span class="rating rating--orange">低（间接）</span></td></tr>
+    <tr><td>10</td><td>中小型气力输送设备企业（注册资本<500万）的具体数量？这些企业目前是否有技术情报采购行为？</td><td>商业提案</td><td><span class="rating rating--yellow">中</span></td></tr>
+    <tr><td>11</td><td>碳排放管理员资格考试的最新报名时间和考试形式（2026年下半年安排）</td><td>现实性审查</td><td><span class="rating rating--yellow">中</span></td></tr>
+    <tr><td>12</td><td>设计院CFD外包对个人供应商的实际准入要求——是否所有设计院都要求营业执照？小型民营设计院是否更灵活？</td><td>现实性审查</td><td><span class="rating rating--yellow">中</span></td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- Divider -->
+<hr>
+
+<!-- Final word -->
+<div class="card card--highlight">
+  <div class="card__label">本周报告核心要义</div>
+  <div class="card__body">
+    <p style="font-size:1rem;font-weight:700;color:var(--deep-blue);">
+      深耕粉煤灰气力输送智能化升级（AI堵料预测、数字孪生、先导式输送系统是当前技术前沿），同时用1-2篇交叉论文（储能材料或碳捕集管输方向）储备横向迁移能力——锚点不动，期权分散。煤电达峰前还有5-10年窗口，够你把两件事都做扎实。
+    </p>
+    <p style="margin-top:0.75rem;font-size:0.85rem;color:var(--gray-500);">
+      本周最重要的方法论收获：当有人用"政策文件说XX"论证某个方向值得投入时，追问一句"实际运营数据怎么说？谁在为这件事流血？"任何声称能给你精确时点和确定路径的人，要么在卖东西，要么在自我欺骗。能源转型的固有特征就是不确定性——建立反脆弱性，不押注单一场景。
+    </p>
+  </div>
+</div>
+
+<div class="report-footer">
+  <p>报告生成：2026年7月17日 · 30-Agent协同系统 · DeepSeek-V4-Pro</p>
+  <p>王泽远 · 能源/动力工程专业 · 粉煤灰气力输送研究方向</p>
+  <p style="margin-top:0.5rem;font-size:0.75rem;">信息检索截止2026年7月17日。所有[待确认]标记项需使用前自行核实。本报告为学术信息整合，不构成投资或择业建议。</p>
+</div>
+
+</div><!-- .container -->
+</body>
+</html>
